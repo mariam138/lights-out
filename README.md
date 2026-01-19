@@ -1,6 +1,6 @@
 # Lights Out
 
-Interactive web game of Lights Out made using TypeScript, HTML and SCSS.
+Interactive web game of Lights Out made using JavaScript, HTML, SCSS and Bootstrap.
 
 ## Pseudocode
 
@@ -41,3 +41,7 @@ Interactive web game of Lights Out made using TypeScript, HTML and SCSS.
 Nice to have features but not part of the MVP:
  - Transitions on click (fading colours into eachother for example)
  - Dark mode
+
+ #### JavaScript
+
+ - 
