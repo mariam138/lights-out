@@ -29,3 +29,15 @@ Interactive web game of Lights Out made using TypeScript, HTML and SCSS.
 
 - There will be a *"New Game"* button to be able to reset the board without refreshing the page
 - Below the board, there will be a display that counts the user's moves
+
+#### SCSS
+
+- Background-colour: white;
+- "Off" squares colour: dark grey / black
+    - This will be the default colour class for each square
+- "On" squares colour: yellow; light bulb icon
+    - This will be a `&--on` modifier that will be applied when toggling
+
+Nice to have features but not part of the MVP:
+ - Transitions on click (fading colours into eachother for example)
+ - Dark mode
