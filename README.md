@@ -87,3 +87,20 @@ Starting a new game:
 - [ ] Reset the moves counter to 0
 - [ ] Regenerate randomly each index's state (true/false)
 - [ ] Make sure the `&--on` modifier is applied to squares with the **true** state
+
+### Features
+
+Features that the game will have, in order of importance:
+
+- [ ] Game board of size 5x5
+- [ ] New game button to restart the board
+- [ ] A moves counter displayed below the game board
+- [ ] A paragraph/modal which has the instructions on how the game works and how to play 
+- [ ] A link that users can click to view the easiest solution for each board
+          
+
+Nice to have but NOT needed for MVP:
+
+- [ ] A timer which starts when user makes the first click
+- [ ] A dark mode for the website
+- [ ] Animated transitions between on/off states of "lights"
