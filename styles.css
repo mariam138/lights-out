@@ -7,3 +7,7 @@
   background-color: #1f1f1f;
   color: whitesmoke;
 }
+.board__cell--on {
+  background-color: #ffffab;
+  color: #1f1f1f;
+}

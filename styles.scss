@@ -8,5 +8,11 @@
   &__cell {
     background-color: #1f1f1f;
     color: whitesmoke;
+
+    // Styling for when light is on
+    &--on {
+      background-color: #ffffab;
+      color: #1f1f1f;
+    }
   }
 }
