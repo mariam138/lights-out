@@ -104,3 +104,4 @@ Nice to have but NOT needed for MVP:
 - [ ] A timer which starts when user makes the first click
 - [ ] A dark mode for the website
 - [ ] Animated transitions between on/off states of "lights"
+- [ ] A favicon for the website
