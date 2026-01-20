@@ -3,6 +3,11 @@
   aspect-ratio: 1;
   border: 2px solid black;
 }
+@media only screen and (min-width: 992px) {
+  .board {
+    max-width: 70%;
+  }
+}
 .board__cell {
   background-color: #1f1f1f;
   color: whitesmoke;

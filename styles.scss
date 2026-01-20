@@ -1,8 +1,20 @@
+// Large screen mixins
+// Replace inner content depending on what is being styled
+@mixin large-screens {
+  @media only screen and (min-width: 992px) {
+    @content;
+  }
+}
+
 // Makes sure grid is always a square on all screen sizes
 .board {
   max-width: 80%;
   aspect-ratio: 1;
   border: 2px solid black;
+
+  @include large-screens {
+    max-width: 70%;
+  }
 
   // Default styling when light is off
   &__cell {
