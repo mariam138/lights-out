@@ -3,3 +3,7 @@
   aspect-ratio: 1;
   border: 2px solid black;
 }
+.board__cell {
+  background-color: #1f1f1f;
+  color: whitesmoke;
+}
