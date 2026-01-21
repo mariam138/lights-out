@@ -73,8 +73,8 @@ Toggle logic:
   - [ ] **Always** toggle the square that's clicked (index)
   - [ ] Change the state of the square - state = !state (false => true or true => false)
 - [ ] Each click the user does increases the move counter by 1
-- [ ] When all index's states are **false** (all lights are off), the user has won the game
-- [ ] Alert to the user that they have won the game
+- [ ] After each move, check if all cell states are **false** (all lights are off)
+- [ ] If yes, display a win message and stop further interactions
 
 Starting a new game:
 
