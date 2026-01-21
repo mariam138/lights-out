@@ -28,6 +28,16 @@ body {
   background-color: whitesmoke;
   border-color: #1f1f1f;
 }
+.game__rules-btn {
+  background-color: #007fa8;
+  color: whitesmoke;
+  border-color: #1f1f1f;
+}
+.game__rules-btn:hover {
+  background-color: whitesmoke;
+  color: #007fa8;
+  border-color: #007fa8;
+}
 
 .board {
   max-width: 80%;
