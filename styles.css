@@ -28,6 +28,11 @@ body {
   background-color: whitesmoke;
   border-color: #1f1f1f;
 }
+@media only screen and (min-width: 992px) {
+  .game__new-game-btn {
+    font-size: 1.5rem;
+  }
+}
 .game__rules-btn {
   background-color: #007fa8;
   color: whitesmoke;
@@ -37,6 +42,11 @@ body {
   background-color: whitesmoke;
   color: #007fa8;
   border-color: #007fa8;
+}
+@media only screen and (min-width: 992px) {
+  .game__rules-btn {
+    font-size: 1.5rem;
+  }
 }
 
 .board {
