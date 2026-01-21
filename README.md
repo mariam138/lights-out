@@ -105,3 +105,4 @@ Nice to have but NOT needed for MVP:
 - [ ] A dark mode for the website
 - [ ] Animated transitions between on/off states of "lights"
 - [ ] A favicon for the website
+- [ ] A leaderboard for least moves used
