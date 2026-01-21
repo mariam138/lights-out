@@ -1,3 +1,7 @@
+body {
+  background-color: #CBF0FD;
+}
+
 .board {
   max-width: 80%;
   aspect-ratio: 1;
