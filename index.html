@@ -152,6 +152,51 @@
         </button>
       </div>
     </div>
+
+    <!-- How to play Modal -->
+    <div
+      class="modal fade"
+      id="rulesModal"
+      tabindex="-1"
+      aria-labelledby="ruleModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-4 fw-bold" id="ruleModalLabel">
+              How to play
+            </h1>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <p class="fw-semibold">
+              The goal of the game is to turn off all the lights in as few moves
+              as possible.
+            </p>
+            <p>
+              Clicking a square toggles its light on or off, as well as the
+              lights above, below, to the left and to the right, but
+              <strong>not</strong> diagonally.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-primary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
   </body>
   <!-- Bootstrap JavaScript -->
   <script
