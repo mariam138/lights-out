@@ -134,10 +134,21 @@
         <div class="col border-secondary-subtle board__cell">25</div>
       </div>
 
-      <!-- New game button -->
       <div class="text-center">
+        <!-- New game button -->
+
         <button type="button" class="btn game__new-game-btn" id="newGameBtn">
           New game
+        </button>
+        <!-- Rules button which triggers a modal -->
+        <button
+          type="button"
+          class="btn game__rules-btn"
+          id="rulesBtn"
+          data-bs-toggle="modal"
+          data-bs-target="#rulesModal"
+        >
+          How to play
         </button>
       </div>
     </div>
