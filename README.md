@@ -59,19 +59,13 @@ Toggle logic:
 - [ ] Get the square's column by doing the modulo of the index over the size
   - `const col = index % size`
   - Eg, 1 % 5 = 0, so row 0 (as we are starting with index 0)
-- [ ] Check which squares can be toggled (ie is the square on the edge of the grid?)
-  - [ ] Check that the row number is above 0 to toggle lights above it
-  - [ ] Check that the row number is less than 4 to toggle lights below it
-  - [ ] Check that the col number is above 0 to toggle lights to the left
-  - [ ] Check that the col number is less than 4 to toggle lights to the right
-  - This can be done using an if/else statement
-- [ ] Tell the code which squares can be toggled once edge cases have been checked
-  - [ ] Toggle above = index - size
-  - [ ] Toggle below = index + size
-  - [ ] Toggle right = index + 1
-  - [ ] Toggle left = index - 1
-  - [ ] **Always** toggle the square that's clicked (index)
-  - [ ] Change the state of the square - state = !state (false => true or true => false)
+- [ ] List targets of cells that could be toggled
+  - [ ] `targets = [index, index - size, index + size, index - 1, index + 1]`
+- [ ] Loop over list of targets and check that the targets are valid before toggling
+  - [ ] for each target in targets:
+        if target >= 0 AND target < totalCells:
+        toggle target
+    - Invalid targets (outside the board or wrapping row) are ignored
 - [ ] Each click the user does increases the move counter by 1
 - [ ] After each move, check if all cell states are **false** (all lights are off)
 - [ ] If yes, display a win message and stop further interactions
