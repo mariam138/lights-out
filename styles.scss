@@ -17,6 +17,12 @@ body {
     border: #1f1f1f 1px solid;
     border-radius: 10px;
     background-color: #7fdcfe;
+    // box-shadow: 2px 2px 5px #1f1f1f;
+
+    @include large-screens {
+      font-size: 1.75rem;
+      max-width: 20%;
+    }
   }
   &__new-game-btn {
     background-color: whitesmoke;

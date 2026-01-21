@@ -8,6 +8,12 @@ body {
   border-radius: 10px;
   background-color: #7fdcfe;
 }
+@media only screen and (min-width: 992px) {
+  .game__moves-display {
+    font-size: 1.75rem;
+    max-width: 20%;
+  }
+}
 .game__new-game-btn {
   background-color: whitesmoke;
   border-color: #1f1f1f;
