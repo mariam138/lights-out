@@ -92,12 +92,11 @@ Starting a new game:
 
 Features that the game will have, in order of importance:
 
-- [ ] Game board of size 5x5
-- [ ] New game button to restart the board
-- [ ] A moves counter displayed below the game board
-- [ ] A paragraph/modal which has the instructions on how the game works and how to play 
+- [x] Game board of size 5x5
+- [x] New game button to restart the board
+- [x] A moves counter displayed above the game board
+- [ ] A paragraph/modal which has the instructions on how the game works and how to play
 - [ ] A link that users can click to view the easiest solution for each board
-          
 
 Nice to have but NOT needed for MVP:
 
