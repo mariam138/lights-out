@@ -1,5 +1,5 @@
 body {
-  background-color: #CBF0FD;
+  background-color: #cbf0fd;
 }
 
 .content__new-game-btn {
@@ -19,7 +19,7 @@ body {
 }
 @media only screen and (min-width: 992px) {
   .board {
-    max-width: 70%;
+    max-width: 50%;
   }
 }
 .board__cell {

@@ -7,7 +7,7 @@
 }
 
 body {
-  background-color: #CBF0FD;
+  background-color: #cbf0fd;
 }
 
 .content {
@@ -29,8 +29,9 @@ body {
   aspect-ratio: 1;
   border: 2px solid black;
 
+  // Prevents the user having to scroll on laptop screens while playing game
   @include large-screens {
-    max-width: 70%;
+    max-width: 50%;
   }
 
   // Default styling when light is off
