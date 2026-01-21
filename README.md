@@ -38,11 +38,6 @@ Interactive web game of Lights Out made using JavaScript, HTML, SCSS and Bootstr
 - "On" squares colour: yellow; light bulb icon
   - This will be a `&--on` modifier that will be applied when toggling
 
-Nice to have features but not part of the MVP:
-
-- Transitions on click (fading colours into eachother for example)
-- Dark mode
-
 #### JavaScript
 
 - Each "square" (column) in the grid will have an index that will be accessed for the logic, as essentially we are working with an array with 25 elements in it, indexed 0 -24
@@ -95,8 +90,8 @@ Features that the game will have, in order of importance:
 - [x] Game board of size 5x5
 - [x] New game button to restart the board
 - [x] A moves counter displayed above the game board
-- [ ] A paragraph/modal which has the instructions on how the game works and how to play
-- [ ] A link that users can click to view the easiest solution for each board
+- [x] A paragraph/modal which has the instructions on how the game works and how to play
+- [x] A link that users can click to view the easiest solution for each board
 
 Nice to have but NOT needed for MVP:
 
