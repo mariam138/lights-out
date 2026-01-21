@@ -8,8 +8,8 @@ Interactive web game of Lights Out made using JavaScript, HTML, SCSS and Bootstr
 
 - The user is presented with a 5x5 grid, displayed with a random number and pattern of "lights" that are on
 - The goal of the user is to turn off **all** the lights on the grid, in the fewest number of moves possible
-- When a square in the grid is clicked, it will toggle the "lights" directly above, below, to the left, to the right and also itself.
-- So for example, the very centre square in the grid is _off_, clicking on it will turn that square _on_, as well as the square above, below, to the left and to the right of it.
+- When a cell in the grid is clicked, it will toggle the "lights" directly above, below, to the left, to the right and also itself.
+- So for example, the very centre cell in the grid is _off_, clicking on it will turn that cell _on_, as well as the cell above, below, to the left and to the right of it.
 
 ### How the game will be built
 
@@ -22,7 +22,7 @@ Interactive web game of Lights Out made using JavaScript, HTML, SCSS and Bootstr
 
 ```
     <div class="row row-cols-5">
-        <!-- 25 .col divs, 1 for each square of the grid -->
+        <!-- 25 .col divs, 1 for each cell of the grid -->
         <div class="col cell"></div>
     </div>
 ```
@@ -33,14 +33,14 @@ Interactive web game of Lights Out made using JavaScript, HTML, SCSS and Bootstr
 #### SCSS
 
 - Background-colour: white;
-- "Off" squares colour: dark grey / black
-  - This will be the default colour class for each square
-- "On" squares colour: yellow; light bulb icon
+- "Off" cells colour: dark grey / black
+  - This will be the default colour class for each cell
+- "On" cells colour: yellow; light bulb icon
   - This will be a `&--on` modifier that will be applied when toggling
 
 #### JavaScript
 
-- Each "square" (column) in the grid will have an index that will be accessed for the logic, as essentially we are working with an array with 25 elements in it, indexed 0 -24
+- Each "cell" (column) in the grid will have an index that will be accessed for the logic, as essentially we are working with an array with 25 elements in it, indexed 0 -24
 
 - [ ] Each cell will be assigned a **boolean** of either _true_ or _false_
   - _true_ means the light is **on**, _false_ means the light is **off**
@@ -53,10 +53,10 @@ Game start:
 Toggle logic:
 
 - [ ] Create variable which stores size of board (`const size = 5` where 5 means a 5x5 grid)
-- [ ] To get row of the square, use it's index
+- [ ] To get row of the cell, use it's index
   - `const row = Math.floor(index / size)`
   - Takes the index number and divides by the size (eg 1/5 = 0.2), then rounds down using Math.Floor to get the row number
-- [ ] Get the square's column by doing the modulo of the index over the size
+- [ ] Get the cell's column number by doing the modulo of the index over the size
   - `const col = index % size`
   - Eg, 1 % 5 = 0, so row 0 (as we are starting with index 0)
 - [ ] List targets of cells that could be toggled
@@ -75,7 +75,7 @@ Starting a new game:
 - [ ] When the "New game" button is clicked, reset the board
 - [ ] Reset the moves counter to 0
 - [ ] Regenerate randomly each index's state (true/false)
-- [ ] Make sure the `&--on` modifier is applied to squares with the **true** state
+- [ ] Make sure the `&--on` modifier is applied to cells with the **true** state
 
 ### Features
 
