@@ -2,6 +2,16 @@ body {
   background-color: #CBF0FD;
 }
 
+.content__new-game-btn {
+  background-color: whitesmoke;
+  border-color: #1f1f1f;
+}
+.content__new-game-btn:hover {
+  background-color: #ffffab;
+  color: #1f1f1f;
+  border-color: #1f1f1f;
+}
+
 .board {
   max-width: 80%;
   aspect-ratio: 1;

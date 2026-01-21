@@ -10,6 +10,19 @@ body {
   background-color: #CBF0FD;
 }
 
+.content {
+  &__new-game-btn {
+    background-color: whitesmoke;
+    border-color: #1f1f1f;
+
+    &:hover {
+      background-color: #ffffab;
+      color: #1f1f1f;
+      border-color: #1f1f1f;
+    }
+  }
+}
+
 // Makes sure grid is always a square on all screen sizes
 .board {
   max-width: 80%;
