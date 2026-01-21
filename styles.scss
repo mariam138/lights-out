@@ -10,7 +10,7 @@ body {
   background-color: #cbf0fd;
 }
 
-.content {
+.game {
   &__new-game-btn {
     background-color: whitesmoke;
     border-color: #1f1f1f;
@@ -18,6 +18,11 @@ body {
     &:hover {
       background-color: #ffffab;
       color: #1f1f1f;
+      border-color: #1f1f1f;
+    }
+
+    &:focus {
+      background-color: whitesmoke;
       border-color: #1f1f1f;
     }
   }
