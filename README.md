@@ -85,7 +85,7 @@ Features that the game will have, in order of importance:
 - [x] New game button to restart the board
 - [x] A moves counter displayed above the game board
 - [x] A paragraph/modal which has the instructions on how the game works and how to play
-- [x] A link that users can click to view the easiest solution for each board
+- [x] A link that users can click to view an easy way to solve the board
 
 Nice to have but NOT needed for MVP:
 
