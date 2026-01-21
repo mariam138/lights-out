@@ -2,6 +2,12 @@ body {
   background-color: #cbf0fd;
 }
 
+.game__moves-display {
+  max-width: 30%;
+  border: #1f1f1f 1px solid;
+  border-radius: 10px;
+  background-color: #7fdcfe;
+}
 .game__new-game-btn {
   background-color: whitesmoke;
   border-color: #1f1f1f;
