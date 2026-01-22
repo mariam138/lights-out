@@ -53,25 +53,20 @@ Game start:
 Toggle logic:
 
 - [ ] Create variable which stores size of board (`const size = 5` where 5 means a 5x5 grid)
-- [ ] To get row of the cell, use it's index
-  - `const row = Math.floor(index / size)`
-  - Takes the index number and divides by the size (eg 1/5 = 0.2), then rounds down using Math.Floor to get the row number
-- [ ] Get the cell's column number by doing the modulo of the index over the size
-  - `const col = index % size`
-  - Eg, 1 % 5 = 0, so row 0 (as we are starting with index 0)
-- [ ] Check which squares can be toggled (ie is the square on the edge of the grid?)
-  - [ ] Check that the row number is above 0 to toggle lights above it
-  - [ ] Check that the row number is less than 4 to toggle lights below it
-  - [ ] Check that the col number is above 0 to toggle lights to the left
-  - [ ] Check that the col number is less than 4 to toggle lights to the right
-  - This can be done using an if/else statement
 - [ ] List targets of cells that could be toggled
   - [ ] `targets = [index, index - size, index + size, index - 1, index + 1]`
 - [ ] Loop over list of targets and check that the targets are valid before toggling
   - [ ] for each target in targets:
         if target >= 0 AND target < totalCells:
         toggle target
-    - Invalid targets (outside the board or wrapping row) are ignored
+    - Invalid targets are ignored, ensures targets are not out of bounds (ie top and bottom rows)
+  - [ ] Get the cell's column number by doing the modulo of the index over the size
+  - `const col = index % size`
+  - Eg, 1 % 5 = 0, so row 0 (as we are starting with index 0)
+    - [ ] Check that target is valid and:
+      - [ ] col of target is > 0 OR col < 4
+      - Ignores invalid targets that would wrap around rows
+
 - [ ] Each click the user does increases the move counter by 1
 - [ ] After each move, check if all cell states are **false** (all lights are off)
 - [ ] If yes, display a win message and stop further interactions
