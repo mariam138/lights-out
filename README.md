@@ -59,6 +59,12 @@ Toggle logic:
 - [ ] Get the cell's column number by doing the modulo of the index over the size
   - `const col = index % size`
   - Eg, 1 % 5 = 0, so row 0 (as we are starting with index 0)
+- [ ] Check which squares can be toggled (ie is the square on the edge of the grid?)
+  - [ ] Check that the row number is above 0 to toggle lights above it
+  - [ ] Check that the row number is less than 4 to toggle lights below it
+  - [ ] Check that the col number is above 0 to toggle lights to the left
+  - [ ] Check that the col number is less than 4 to toggle lights to the right
+  - This can be done using an if/else statement
 - [ ] List targets of cells that could be toggled
   - [ ] `targets = [index, index - size, index + size, index - 1, index + 1]`
 - [ ] Loop over list of targets and check that the targets are valid before toggling
