@@ -42,13 +42,13 @@ Interactive web game of Lights Out made using JavaScript, HTML, SCSS and Bootstr
 
 - Each "cell" (column) in the grid will have an index that will be accessed for the logic, as essentially we are working with an array with 25 elements in it, indexed 0 -24
 
-- [ ] Each cell will be assigned a **boolean** of either _true_ or _false_
+- [x] Each cell will be assigned a **boolean** of either _true_ or _false_
   - _true_ means the light is **on**, _false_ means the light is **off**
 
 Game start:
 
-- [ ] Randomly set the boolean at each index to be either true or false
-- [ ] When set to _true_, add the `&--on` modifier
+- [x] Randomly set the boolean at each index to be either true or false
+- [x] When set to _true_, add the `&--on` modifier
 
 Toggle logic:
 
