@@ -26,12 +26,20 @@ const assignCellBoolean = (cellsArr) => {
 
 assignCellBoolean(cells);
 
-// handleClick for each cell in cells array
-// const handleClick = () => {
+// // handleClick for each cell in cells array
+// const handleClick = (e) => {
+
 //   console.log("click");
+//   console.log(e.target);
+
 // };
 
+const handleToggleCell = (e) => {
+  console.log("click");
+  e.target.classList.toggle("board__cell--on");
+};
+
 // Add handleClick callbackfn to each cell in cells array
-// cells.forEach((cell) => {
-//   cell.addEventListener("click", handleClick);
-// });
+cells.forEach((cell) => {
+  cell.addEventListener("click", handleToggleCell);
+});
