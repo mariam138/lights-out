@@ -91,6 +91,7 @@ Features that the game will have, in order of importance:
 
 Nice to have but NOT needed for MVP:
 
+- [ ] Initialise all boards to be solvable (currently not every board can be solved)
 - [ ] A timer which starts when user makes the first click
 - [ ] A dark mode for the website
 - [ ] Animated transitions between on/off states of "lights"
