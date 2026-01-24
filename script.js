@@ -46,9 +46,13 @@ const handleToggleCell = (e) => {
   ];
 
   for (const target of toggleTargets) {
+    // console.log(cells.length);
+
     // let target = cell[index]
     // e.target.classList.toggle("board__cell--on");
-    cells[target].classList.toggle("board__cell--on");
+    if (target >= 0 && target < cells.length) {
+      cells[target].classList.toggle("board__cell--on");
+    }
   }
 
   // e.target.classList.toggle("board__cell--on");
