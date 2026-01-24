@@ -34,6 +34,10 @@ const handleToggleCell = (e) => {
 
   let index = cells.indexOf(e.target);
   // console.log(cell, index);
+  const row = Math.floor(index / boardSize);
+  // console.log(row);
+  const col = index % boardSize;
+  // console.log("index: ", index, "row: ", row, "col: ", col);
 
   // console.log("cell index: ", index);
   // Cells that should toggle when target cell is clicked
@@ -47,11 +51,17 @@ const handleToggleCell = (e) => {
 
   for (const target of toggleTargets) {
     // console.log(cells.length);
+    const targetRow = Math.floor(target / boardSize);
+    const targetCol = target % boardSize;
+    // console.log(targetRow);
 
     // let target = cell[index]
     // e.target.classList.toggle("board__cell--on");
     if (target >= 0 && target < cells.length) {
-      cells[target].classList.toggle("board__cell--on");
+      // row = Math.floor(index / boardSize)
+      if (targetRow === row ||targetCol === col) {
+        cells[target].classList.toggle("board__cell--on");
+      }
     }
   }
 
