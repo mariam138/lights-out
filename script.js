@@ -71,6 +71,8 @@ const handleToggleCell = (e) => {
       }
     }
   }
+
+  checkUserWins();
 };
 
 // Add handleToggleCell callbackfn to each cell in cells array
