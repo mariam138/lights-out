@@ -58,6 +58,7 @@ const handleToggleCell = (e) => {
         (targetCol === col && Math.abs(targetRow - row) === 1) ||
         (targetRow === row && Math.abs(targetCol - col) === 1)
       ) {
+        cellStates[target] = !cellStates[target];
         cells[target].classList.toggle("board__cell--on");
       }
     }
