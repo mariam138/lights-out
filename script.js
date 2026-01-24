@@ -30,6 +30,7 @@ const cellStates = assignCellBoolean(cells);
 
 /**
  * Checks that all cells are off before alerting to the user that they have won.
+ * @param {} e Click event passed through to event listener
  */
 const checkUserWins = (e) => {
   const win = cellStates.every((state) => state === false);
