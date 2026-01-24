@@ -22,7 +22,7 @@ const assignCellBoolean = (cellsArr) => {
   return cellStatesArr;
 };
 
-assignCellBoolean(cells);
+const cellStates = assignCellBoolean(cells);
 
 // Function to increase move counter when clicked
 // Initialise moves = 0
