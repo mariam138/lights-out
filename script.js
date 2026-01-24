@@ -1,9 +1,7 @@
 const nodeCells = document.querySelectorAll(".board__cell");
-// console.log(nodeCells);
 
 // Converts node list into an actual array to prevent any bugs further on in the logic
 const cells = Array.from(nodeCells);
-// console.log(cells[12]);
 
 /**
  * Initialises the game board by assigning each cell a random boolean state.
@@ -26,6 +24,15 @@ const assignCellBoolean = (cellsArr) => {
 
 assignCellBoolean(cells);
 
+// Function to increase move counter when clicked
+// Initialise moves = 0
+// Call function inside handleToggleCell
+
+/**
+ * Toggles the "on/off" state of the cell that is clicked
+ * and cells above, below, left and right, given that they are a valid target.
+ * @param {} e Click event passed through to event listener
+ */
 const handleToggleCell = (e) => {
   const boardSize = 5;
 
