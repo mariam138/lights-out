@@ -28,7 +28,9 @@ const cellStates = assignCellBoolean(cells);
 // Initialise moves = 0
 // Call function inside handleToggleCell
 
-// Check that the user wins
+/**
+ * Checks that all cells are off before alerting to the user that they have won.
+ */
 const checkUserWins = () => {
   const win = cellStates.every((state) => state === false);
   if (win) {
