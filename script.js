@@ -26,20 +26,35 @@ const assignCellBoolean = (cellsArr) => {
 
 assignCellBoolean(cells);
 
-// // handleClick for each cell in cells array
-// const handleClick = (e) => {
-
-//   console.log("click");
-//   console.log(e.target);
-
-// };
-
 const handleToggleCell = (e) => {
-  console.log("click");
-  e.target.classList.toggle("board__cell--on");
+  const boardSize = 5;
+
+  // console.log(cells.indexOf(e.target));
+  let cell = e.target;
+
+  let index = cells.indexOf(e.target);
+  // console.log(cell, index);
+
+  // console.log("cell index: ", index);
+  // Cells that should toggle when target cell is clicked
+  const toggleTargets = [
+    index,
+    index - boardSize,
+    index + boardSize,
+    index - 1,
+    index + 1,
+  ];
+
+  for (const target of toggleTargets) {
+    // let target = cell[index]
+    // e.target.classList.toggle("board__cell--on");
+    cells[target].classList.toggle("board__cell--on");
+  }
+
+  // e.target.classList.toggle("board__cell--on");
 };
 
-// Add handleClick callbackfn to each cell in cells array
+// Add handleToggleCell callbackfn to each cell in cells array
 cells.forEach((cell) => {
   cell.addEventListener("click", handleToggleCell);
 });
