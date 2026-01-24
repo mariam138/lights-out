@@ -31,10 +31,12 @@ const cellStates = assignCellBoolean(cells);
 /**
  * Checks that all cells are off before alerting to the user that they have won.
  */
-const checkUserWins = () => {
+const checkUserWins = (e) => {
   const win = cellStates.every((state) => state === false);
   if (win) {
+    e.preventDefault()
     alert("WINNER!!!!!!!!");
+    
   }
 };
 
@@ -74,7 +76,7 @@ const handleToggleCell = (e) => {
     }
   }
 
-  checkUserWins();
+  checkUserWins(e);
 };
 
 // Add handleToggleCell callbackfn to each cell in cells array
