@@ -29,18 +29,10 @@ assignCellBoolean(cells);
 const handleToggleCell = (e) => {
   const boardSize = 5;
 
-  // console.log(cells.indexOf(e.target));
-  let cell = e.target;
-
-  let index = cells.indexOf(e.target);
-  // console.log(cell, index);
+  const index = cells.indexOf(e.target);
   const row = Math.floor(index / boardSize);
-  // console.log(row);
   const col = index % boardSize;
-  // console.log("index: ", index, "row: ", row, "col: ", col);
 
-  // console.log("cell index: ", index);
-  // Cells that should toggle when target cell is clicked
   const toggleTargets = [
     index,
     index - boardSize,
@@ -50,22 +42,19 @@ const handleToggleCell = (e) => {
   ];
 
   for (const target of toggleTargets) {
-    // console.log(cells.length);
     const targetRow = Math.floor(target / boardSize);
     const targetCol = target % boardSize;
-    // console.log(targetRow);
 
-    // let target = cell[index]
-    // e.target.classList.toggle("board__cell--on");
     if (target >= 0 && target < cells.length) {
-      // row = Math.floor(index / boardSize)
-      if (targetRow === row ||targetCol === col) {
+      if (
+        (targetRow === row && targetCol === col) ||
+        (targetCol === col && Math.abs(targetRow - row) === 1) ||
+        (targetRow === row && Math.abs(targetCol - col) === 1)
+      ) {
         cells[target].classList.toggle("board__cell--on");
       }
     }
   }
-
-  // e.target.classList.toggle("board__cell--on");
 };
 
 // Add handleToggleCell callbackfn to each cell in cells array
