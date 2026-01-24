@@ -97,3 +97,7 @@ Nice to have but NOT needed for MVP:
 - [ ] Animated transitions between on/off states of "lights"
 - [ ] A favicon for the website
 - [ ] A leaderboard for least moves used
+
+## Code Adaptations
+
+- Generating random booleans is adapted from [this post](https://www.30secondsofcode.org/js/s/random-boolean/) on **30secondsofcode**
