@@ -52,24 +52,25 @@ Game start:
 
 Toggle logic:
 
-- [ ] Create variable which stores size of board (`const size = 5` where 5 means a 5x5 grid)
-- [ ] List targets of cells that could be toggled
-  - [ ] `targets = [index, index - size, index + size, index - 1, index + 1]`
-- [ ] Loop over list of targets and check that the targets are valid before toggling
-  - [ ] for each target in targets:
+- [x] Create variable which stores size of board (`const size = 5` where 5 means a 5x5 grid)
+- [x] List targets of cells that could be toggled
+  - [x] `targets = [index, index - size, index + size, index - 1, index + 1]`
+- [x] Loop over list of targets and check that the targets are valid before toggling
+  - [x] for each target in targets:
         if target >= 0 AND target < totalCells:
         toggle target
     - Invalid targets are ignored, ensures targets are not out of bounds (ie top and bottom rows)
-  - [ ] Get the cell's column number by doing the modulo of the index over the size
+  - [x] Get the cell's column number by doing the modulo of the index over the size
   - `const col = index % size`
   - Eg, 1 % 5 = 0, so row 0 (as we are starting with index 0)
-    - [ ] Check that target is valid and:
-      - [ ] col of target is > 0 OR col < 4
+    - [x] Check that target is valid and:
+      - [x] col of target is > 0 OR col < 4
       - Ignores invalid targets that would wrap around rows
 
 - [ ] Each click the user does increases the move counter by 1
-- [ ] After each move, check if all cell states are **false** (all lights are off)
-- [ ] If yes, display a win message and stop further interactions
+- [x] After each move, check if all cell states are **false** (all lights are off)
+- [x] If yes, display a win message 
+  - [ ] and stop further interactions
 
 Starting a new game:
 
