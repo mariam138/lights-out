@@ -30,46 +30,6 @@ const assignCellBoolean = (cellsArr) => {
 // Initialise moves = 0
 // Call function inside handleToggleCell
 
-/**
- * Toggles the "on/off" state of the cell that is clicked
- * and cells above, below, left and right, given that they are a valid target.
- * @param {} e Click event passed through to event listener
- */
-const handleToggleCell = (e) => {
-  const boardSize = 5;
-
-  const index = cells.indexOf(e.target);
-  const row = Math.floor(index / boardSize);
-  const col = index % boardSize;
-
-  const toggleTargets = [
-    index,
-    index - boardSize,
-    index + boardSize,
-    index - 1,
-    index + 1,
-  ];
-
-  for (const target of toggleTargets) {
-    const targetRow = Math.floor(target / boardSize);
-    const targetCol = target % boardSize;
-
-    if (target >= 0 && target < cells.length) {
-      if (
-        (targetRow === row && targetCol === col) ||
-        (targetCol === col && Math.abs(targetRow - row) === 1) ||
-        (targetRow === row && Math.abs(targetCol - col) === 1)
-      ) {
-        cellStates[target] = !cellStates[target];
-        cells[target].classList.toggle("board__cell--on");
-      }
-    }
-  }
-
-  movesCounter();
-  checkUserWins();
-};
-
 // Function which starts game
 const startGame = () => {
   // Assign cellStates
@@ -91,6 +51,46 @@ const startGame = () => {
     if (win) {
       alert("WINNER!!!!!!!!");
     }
+  };
+
+  /**
+   * Toggles the "on/off" state of the cell that is clicked
+   * and cells above, below, left and right, given that they are a valid target.
+   * @param {} e Click event passed through to event listener
+   */
+  const handleToggleCell = (e) => {
+    const boardSize = 5;
+
+    const index = cells.indexOf(e.target);
+    const row = Math.floor(index / boardSize);
+    const col = index % boardSize;
+
+    const toggleTargets = [
+      index,
+      index - boardSize,
+      index + boardSize,
+      index - 1,
+      index + 1,
+    ];
+
+    for (const target of toggleTargets) {
+      const targetRow = Math.floor(target / boardSize);
+      const targetCol = target % boardSize;
+
+      if (target >= 0 && target < cells.length) {
+        if (
+          (targetRow === row && targetCol === col) ||
+          (targetCol === col && Math.abs(targetRow - row) === 1) ||
+          (targetRow === row && Math.abs(targetCol - col) === 1)
+        ) {
+          cellStates[target] = !cellStates[target];
+          cells[target].classList.toggle("board__cell--on");
+        }
+      }
+    }
+
+    movesCounter();
+    checkUserWins();
   };
   // Add handleToggleCell callbackfn to each cell in cells array
   cells.forEach((cell) => {
