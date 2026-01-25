@@ -98,7 +98,9 @@ cells.forEach((cell) => {
   cell.addEventListener("click", handleToggleCell);
 });
 
-// Function which starts game
+/**
+ * Resets moves to 0, generates new board and sets gameActive flag to true when a new game is started.
+ */
 const startGame = () => {
   moves = 0;
   movesDisplay.innerText = `Moves: ${moves}`;
