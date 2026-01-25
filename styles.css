@@ -62,6 +62,7 @@ body {
 .board__cell {
   background-color: #1f1f1f;
   color: whitesmoke;
+  cursor: pointer;
 }
 .board__cell--on {
   background-color: #ffffab;

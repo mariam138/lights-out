@@ -79,6 +79,7 @@ body {
   &__cell {
     background-color: #1f1f1f;
     color: whitesmoke;
+    cursor: pointer;
 
     // Styling for when light is on
     &--on {
