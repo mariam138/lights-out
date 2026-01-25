@@ -35,6 +35,9 @@ const assignCellBoolean = (cellsArr) => {
 let cellStates = assignCellBoolean(cells);
 let moves = 0;
 
+// Create flag to see if game is active
+let gameActive = true;
+
 /**
  * Checks that all cells are off before alerting to the user that they have won.
  * @returns {boolean} If user has won game or not
@@ -43,6 +46,7 @@ const checkUserWins = () => {
   const win = cellStates.every((state) => state === false);
   if (win) {
     alert("WINNER!!!!!!!!");
+    gameActive = false;
   }
   return win;
 };
@@ -59,6 +63,7 @@ const movesCounter = () => {
  * @param {} e Click event passed through to event listener
  */
 const handleToggleCell = (e) => {
+  if (!gameActive) return;
   const boardSize = 5;
 
   const index = cells.indexOf(e.target);
@@ -102,6 +107,7 @@ const startGame = () => {
   moves = 0;
   movesDisplay.innerText = `Moves: ${moves}`;
   cellStates = assignCellBoolean(cells);
+  gameActive = true;
 };
 
 newGameBtn.addEventListener("click", startGame);
