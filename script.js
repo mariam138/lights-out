@@ -45,7 +45,9 @@ const checkUserWins = () => {
   return win;
 };
 
-// Increase moves
+/**
+ * Increases moves for each user click on board, while updating the moves display.
+ */
 const movesCounter = () => {
   ++moves;
   movesDisplay.innerText = `Moves: ${moves}`;
