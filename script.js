@@ -20,7 +20,7 @@ const boardSize = 5;
  * Logic to toggle states of clicked and adjacent cells.
  * @param {number} index - index of toggled cell
  * @param {number} size - size of game board
- * @param {boolean[]} statesArr - array containing the states of each cell
+ * @param {boolean[]} statesArr - array containing the corresponding states of each cell
  */
 const toggleCellState = (index, size, statesArr) => {
   const row = Math.floor(index / size);
@@ -50,17 +50,32 @@ const toggleCellState = (index, size, statesArr) => {
   }
 };
 
+/**
+ * A function that generates a new game board whenever the page is loaded, or user clicks
+ * "new game". Each board generated is solvable.
+ * @param {HTMLElement[]} cellsArr - array of cells from game board
+ * @param {number} boardSize - size of game board
+ * @param {number} randomClicks - number of random clicks to generate, defaults to 5
+ * @returns {boolean[]} - array containing the corresponding states of each cell
+ */
 const generateSolvableBoard = (cellsArr, boardSize, randomClicks = 5) => {
+  // Starts game with all lights off
   const statesArr = Array(cellsArr.length).fill(false);
 
+  // Randomly clicks cells on board to then toggle its targets
+  // This allows game to be solvable in a reversed-engineered way,
+  // rather than just generating random states
   for (let i = 0; i < randomClicks; i++) {
     const randomIndex = Math.floor(Math.random() * cellsArr.length);
     toggleCellState(randomIndex, boardSize, statesArr);
   }
 
   cellsArr.forEach((cell, i) => {
-    if (statesArr[i]) cell.classList.add("board__cell--on");
-    else cell.classList.remove("board__cell--on");
+    if (statesArr[i]) {
+      cell.classList.add("board__cell--on");
+    } else {
+      cell.classList.remove("board__cell--on");
+    }
   });
 
   return statesArr;
