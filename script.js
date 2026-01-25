@@ -1,13 +1,7 @@
+// Convert node list into an array for game logic
 const nodeCells = document.querySelectorAll(".board__cell");
-
-// Converts node list into an actual array to prevent any bugs further on in the logic
 const cells = Array.from(nodeCells);
-
-// Get moves display div
 const movesDisplay = document.querySelector("#movesDisplay");
-// console.log(movesDisplay);
-
-// Get new game btn
 const newGameBtn = document.querySelector("#newGameBtn");
 
 /**
@@ -31,15 +25,15 @@ const assignCellBoolean = (cellsArr) => {
   return cellStatesArr;
 };
 
-// Assign cellStates
+// Create new array of cell states
 let cellStates = assignCellBoolean(cells);
 let moves = 0;
-
-// Create flag to see if game is active
+// Create flag to see if game is active to check interactivity
 let gameActive = true;
 
 /**
  * Checks that all cells are off before alerting to the user that they have won.
+ * Prevents further interaction once user has won game.
  * @returns {boolean} If user has won game or not
  */
 const checkUserWins = () => {
@@ -98,10 +92,10 @@ const handleToggleCell = (e) => {
   checkUserWins();
 };
 
-// Add event listener to cells only once
 cells.forEach((cell) => {
   cell.addEventListener("click", handleToggleCell);
 });
+
 // Function which starts game
 const startGame = () => {
   moves = 0;
