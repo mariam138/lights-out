@@ -7,9 +7,8 @@ const cells = Array.from(nodeCells);
 const movesDisplay = document.querySelector("#movesDisplay");
 
 // Get new game btn
-const newGameBtn = document.querySelector('#newGameBtn');
+const newGameBtn = document.querySelector("#newGameBtn");
 // console.log(newGameBtn);
-
 
 /**
  * Initialises the game board by assigning each cell a random boolean state.
@@ -101,5 +100,7 @@ const startGame = () => {
     cell.addEventListener("click", handleToggleCell);
   });
 };
+
+newGameBtn.addEventListener("click", startGame);
 
 // startGame();
