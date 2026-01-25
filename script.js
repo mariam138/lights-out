@@ -94,11 +94,13 @@ const handleToggleCell = (e) => {
   checkUserWins();
 };
 
-// Function which starts game
-const startGame = () => {
+
   // Assign cellStates
   const cellStates = assignCellBoolean(cells);
   let moves = 0;
+// Function which starts game
+const startGame = () => {
+
   movesCounter();
   cells.forEach((cell) => {
     cell.addEventListener("click", handleToggleCell);
