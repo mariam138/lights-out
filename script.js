@@ -41,15 +41,6 @@ const checkUserWins = () => {
   }
 };
 
-
-// Increase moves
-const movesCounter = () => {
-  ++moves;
-  console.log("moves", moves);
-
-  movesDisplay.innerText = `Moves: ${moves}`;
-};
-
 /**
  * Toggles the "on/off" state of the cell that is clicked
  * and cells above, below, left and right, given that they are a valid target.
@@ -95,7 +86,13 @@ const startGame = () => {
   // Assign cellStates
   const cellStates = assignCellBoolean(cells);
   let moves = 0;
-  // movesCounter();
+  // Increase moves
+  const movesCounter = () => {
+    ++moves;
+    console.log("moves", moves);
+
+    movesDisplay.innerText = `Moves: ${moves}`;
+  };
   // Add handleToggleCell callbackfn to each cell in cells array
   cells.forEach((cell) => {
     cell.addEventListener("click", handleToggleCell);
