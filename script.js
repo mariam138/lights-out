@@ -31,17 +31,6 @@ const assignCellBoolean = (cellsArr) => {
 // Call function inside handleToggleCell
 
 /**
- * Checks that all cells are off before alerting to the user that they have won.
- * @param {} e Click event passed through to event listener
- */
-const checkUserWins = () => {
-  const win = cellStates.every((state) => state === false);
-  if (win) {
-    alert("WINNER!!!!!!!!");
-  }
-};
-
-/**
  * Toggles the "on/off" state of the cell that is clicked
  * and cells above, below, left and right, given that they are a valid target.
  * @param {} e Click event passed through to event listener
@@ -92,6 +81,16 @@ const startGame = () => {
     console.log("moves", moves);
 
     movesDisplay.innerText = `Moves: ${moves}`;
+  };
+  /**
+   * Checks that all cells are off before alerting to the user that they have won.
+   * @param {} e Click event passed through to event listener
+   */
+  const checkUserWins = () => {
+    const win = cellStates.every((state) => state === false);
+    if (win) {
+      alert("WINNER!!!!!!!!");
+    }
   };
   // Add handleToggleCell callbackfn to each cell in cells array
   cells.forEach((cell) => {
