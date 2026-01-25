@@ -16,6 +16,35 @@ let moves = 0;
 let gameActive = true;
 const boardSize = 5;
 
+const toggleCellState = (index, size, statesArr) => {
+  const row = Math.floor(index / size);
+  const col = index % size;
+
+  const toggleTargets = [
+    index,
+    index - size,
+    index + size,
+    index - 1,
+    index + 1,
+  ];
+
+  for (const target of toggleTargets) {
+    const targetRow = Math.floor(target / size);
+    const targetCol = target % size;
+
+    if (target >= 0 && target < statesArr.length) {
+      if (
+        (targetRow === row && targetCol === col) ||
+        (targetCol === col && Math.abs(targetRow - row) === 1) ||
+        (targetRow === row && Math.abs(targetCol - col) === 1)
+      ) {
+        statesArr[target] = !statesArr[target];
+        // cells[target].classList.toggle("board__cell--on");
+      }
+    }
+  }
+};
+
 /**
  * Initialises the game board by assigning each cell a random boolean state.
  * Value true represents an "on" cell and applies "board__cell--on" class to
@@ -36,8 +65,6 @@ const assignCellBoolean = (cellsArr) => {
 
   return cellStatesArr;
 };
-
-
 
 /**
  * Checks that all cells are off before alerting to the user that they have won.
