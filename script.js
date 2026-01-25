@@ -39,8 +39,11 @@ let gameActive = true;
 const checkUserWins = () => {
   const win = cellStates.every((state) => state === false);
   if (win) {
-    alert("WINNER!!!!!!!!");
     gameActive = false;
+    const gameWonModal = new bootstrap.Modal(
+      document.querySelector("#gameWonModal"),
+    );
+    gameWonModal.show();
   }
   return win;
 };
