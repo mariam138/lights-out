@@ -31,6 +31,10 @@ const assignCellBoolean = (cellsArr) => {
   return cellStatesArr;
 };
 
+// Assign cellStates
+let cellStates = assignCellBoolean(cells);
+let moves = 0;
+
 // Function to increase move counter when clicked
 // Initialise moves = 0
 // Call function inside handleToggleCell
@@ -45,8 +49,6 @@ const checkUserWins = () => {
     alert("WINNER!!!!!!!!");
   }
 };
-
-// let moves = 0;
 
 // Increase moves
 const movesCounter = () => {
@@ -95,10 +97,6 @@ const handleToggleCell = (e) => {
   movesCounter();
   checkUserWins();
 };
-
-// Assign cellStates
-const cellStates = assignCellBoolean(cells);
-let moves = 0;
 
 // Add event listener to cells only once
 cells.forEach((cell) => {
