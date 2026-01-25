@@ -23,6 +23,8 @@ const assignCellBoolean = (cellsArr) => {
     cellStatesArr[i] = Math.random() >= 0.5;
     if (cellStatesArr[i] === true) {
       cellsArr[i].classList.add("board__cell--on");
+    } else if (cellStatesArr[i] === false) {
+      cellsArr[i].classList.remove("board__cell--on");
     }
   }
 
