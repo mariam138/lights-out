@@ -7,7 +7,6 @@ const cells = Array.from(nodeCells);
 const movesDisplay = document.querySelector("#movesDisplay");
 // console.log(movesDisplay);
 
-
 /**
  * Initialises the game board by assigning each cell a random boolean state.
  * Value true represents an "on" cell and applies "board__cell--on" class to
@@ -47,6 +46,8 @@ const checkUserWins = () => {
 // Increase moves
 const movesCounter = () => {
   let moves = 0;
+  ++moves;
+  movesDisplay.innerText = `Moves: ${moves}`;
 };
 
 /**
