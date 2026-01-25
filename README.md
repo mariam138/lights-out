@@ -70,7 +70,7 @@ Toggle logic:
 - [x] Each click the user does increases the move counter by 1
 - [x] After each move, check if all cell states are **false** (all lights are off)
 - [x] If yes, display a win message 
-  - [ ] and stop further interactions
+  - [x] and stop further interactions
 
 Starting a new game:
 
