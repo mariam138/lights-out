@@ -67,17 +67,17 @@ Toggle logic:
       - [x] col of target is > 0 OR col < 4
       - Ignores invalid targets that would wrap around rows
 
-- [ ] Each click the user does increases the move counter by 1
+- [x] Each click the user does increases the move counter by 1
 - [x] After each move, check if all cell states are **false** (all lights are off)
 - [x] If yes, display a win message 
   - [ ] and stop further interactions
 
 Starting a new game:
 
-- [ ] When the "New game" button is clicked, reset the board
-- [ ] Reset the moves counter to 0
-- [ ] Regenerate randomly each index's state (true/false)
-- [ ] Make sure the `&--on` modifier is applied to cells with the **true** state
+- [x] When the "New game" button is clicked, reset the board
+- [x] Reset the moves counter to 0
+- [x] Regenerate randomly each index's state (true/false)
+- [x] Make sure the `&--on` modifier is applied to cells with the **true** state
 
 ### Features
 
