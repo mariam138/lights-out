@@ -3,6 +3,11 @@ const nodeCells = document.querySelectorAll(".board__cell");
 // Converts node list into an actual array to prevent any bugs further on in the logic
 const cells = Array.from(nodeCells);
 
+// Get moves display div
+const movesDisplay = document.querySelector("#movesDisplay");
+// console.log(movesDisplay);
+
+
 /**
  * Initialises the game board by assigning each cell a random boolean state.
  * Value true represents an "on" cell and applies "board__cell--on" class to
@@ -37,6 +42,11 @@ const checkUserWins = () => {
   if (win) {
     alert("WINNER!!!!!!!!");
   }
+};
+
+// Increase moves
+const movesCounter = () => {
+  let moves = 0;
 };
 
 /**
