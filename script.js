@@ -106,6 +106,7 @@ cells.forEach((cell) => {
 const startGame = () => {
   moves = 0;
   movesDisplay.innerText = `Moves: ${moves}`;
+  cellStates = assignCellBoolean(cells);
 };
 
 newGameBtn.addEventListener("click", startGame);
