@@ -94,17 +94,17 @@ const handleToggleCell = (e) => {
   checkUserWins();
 };
 
+// Assign cellStates
+const cellStates = assignCellBoolean(cells);
+let moves = 0;
 
-  // Assign cellStates
-  const cellStates = assignCellBoolean(cells);
-  let moves = 0;
+// Add event listener to cells only once
+cells.forEach((cell) => {
+  cell.addEventListener("click", handleToggleCell);
+});
 // Function which starts game
 const startGame = () => {
-
   movesCounter();
-  cells.forEach((cell) => {
-    cell.addEventListener("click", handleToggleCell);
-  });
 };
 
 newGameBtn.addEventListener("click", startGame);
