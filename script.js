@@ -43,10 +43,13 @@ const checkUserWins = () => {
   }
 };
 
+let moves = 0;
+
 // Increase moves
 const movesCounter = () => {
-  let moves = 0;
   ++moves;
+  console.log("moves", moves);
+
   movesDisplay.innerText = `Moves: ${moves}`;
 };
 
@@ -86,6 +89,7 @@ const handleToggleCell = (e) => {
     }
   }
 
+  movesCounter();
   checkUserWins();
 };
 
