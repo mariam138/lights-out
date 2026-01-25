@@ -16,6 +16,12 @@ let moves = 0;
 let gameActive = true;
 const boardSize = 5;
 
+/**
+ * Logic to toggle states of clicked and adjacent cells.
+ * @param {number} index - index of toggled cell
+ * @param {number} size - size of game board
+ * @param {boolean[]} statesArr - array containing the states of each cell
+ */
 const toggleCellState = (index, size, statesArr) => {
   const row = Math.floor(index / size);
   const col = index % size;
@@ -39,7 +45,6 @@ const toggleCellState = (index, size, statesArr) => {
         (targetRow === row && Math.abs(targetCol - col) === 1)
       ) {
         statesArr[target] = !statesArr[target];
-        // cells[target].classList.toggle("board__cell--on");
       }
     }
   }
