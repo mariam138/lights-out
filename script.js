@@ -9,6 +9,13 @@ const winModalEl = document.querySelector("#gameWonModal");
 const gameWonModal = new bootstrap.Modal(winModalEl);
 const totalMovesPara = document.querySelector("#winModalMovesPara");
 
+// Game state variables
+let cellStates = [];
+let moves = 0;
+// Create flag to see if game is active to check interactivity
+let gameActive = true;
+const boardSize = 5;
+
 /**
  * Initialises the game board by assigning each cell a random boolean state.
  * Value true represents an "on" cell and applies "board__cell--on" class to
@@ -30,11 +37,7 @@ const assignCellBoolean = (cellsArr) => {
   return cellStatesArr;
 };
 
-// Create new array of cell states
-let cellStates = assignCellBoolean(cells);
-let moves = 0;
-// Create flag to see if game is active to check interactivity
-let gameActive = true;
+
 
 /**
  * Checks that all cells are off before alerting to the user that they have won.
