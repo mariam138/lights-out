@@ -45,26 +45,42 @@ const toggleCellState = (index, size, statesArr) => {
   }
 };
 
-/**
- * Initialises the game board by assigning each cell a random boolean state.
- * Value true represents an "on" cell and applies "board__cell--on" class to
- * the corresponding DOM element.
- * @param {HTMLElement[]} cellsArr Array of cell DOM elements
- * @returns {boolean[]} Array of boolean cell states aligned by index with cellsArr
- */
-const assignCellBoolean = (cellsArr) => {
-  const cellStatesArr = [];
-  for (let i = 0; i < cellsArr.length; i++) {
-    cellStatesArr[i] = Math.random() >= 0.5;
-    if (cellStatesArr[i] === true) {
-      cellsArr[i].classList.add("board__cell--on");
-    } else if (cellStatesArr[i] === false) {
-      cellsArr[i].classList.remove("board__cell--on");
-    }
+const generateSolvableBoard = (cellsArr, boardSize, randomClicks = 5) => {
+  const statesArr = Array(cellsArr.length).fill(false);
+
+  for (let i = 0; i < randomClicks; i++) {
+    const randomIndex = Math.floor(Math.random() * cellsArr.length);
+    toggleCellState(randomIndex, boardSize, statesArr);
   }
 
-  return cellStatesArr;
+  cellsArr.forEach((cell, i) => {
+    if (statesArr[i]) cell.classList.add("board__cell--on");
+    else cell.classList.remove("board__cell--on");
+  });
+
+  return statesArr;
 };
+
+// /**
+//  * Initialises the game board by assigning each cell a random boolean state.
+//  * Value true represents an "on" cell and applies "board__cell--on" class to
+//  * the corresponding DOM element.
+//  * @param {HTMLElement[]} cellsArr Array of cell DOM elements
+//  * @returns {boolean[]} Array of boolean cell states aligned by index with cellsArr
+//  */
+// const assignCellBoolean = (cellsArr) => {
+//   const cellStatesArr = [];
+//   for (let i = 0; i < cellsArr.length; i++) {
+//     cellStatesArr[i] = Math.random() >= 0.5;
+//     if (cellStatesArr[i] === true) {
+//       cellsArr[i].classList.add("board__cell--on");
+//     } else if (cellStatesArr[i] === false) {
+//       cellsArr[i].classList.remove("board__cell--on");
+//     }
+//   }
+
+//   return cellStatesArr;
+// };
 
 /**
  * Checks that all cells are off before alerting to the user that they have won.
@@ -96,35 +112,16 @@ const movesCounter = () => {
  */
 const handleToggleCell = (e) => {
   if (!gameActive) return;
-  const boardSize = 5;
+  // const boardSize = 5;
 
   const index = cells.indexOf(e.target);
-  const row = Math.floor(index / boardSize);
-  const col = index % boardSize;
+  toggleCellState(index, boardSize, cellStates);
 
-  const toggleTargets = [
-    index,
-    index - boardSize,
-    index + boardSize,
-    index - 1,
-    index + 1,
-  ];
-
-  for (const target of toggleTargets) {
-    const targetRow = Math.floor(target / boardSize);
-    const targetCol = target % boardSize;
-
-    if (target >= 0 && target < cells.length) {
-      if (
-        (targetRow === row && targetCol === col) ||
-        (targetCol === col && Math.abs(targetRow - row) === 1) ||
-        (targetRow === row && Math.abs(targetCol - col) === 1)
-      ) {
-        cellStates[target] = !cellStates[target];
-        cells[target].classList.toggle("board__cell--on");
-      }
-    }
-  }
+  // Sync DOM with state
+  cells.forEach((cell, i) => {
+    if (cellStates[i]) cell.classList.add("board__cell--on");
+    else cell.classList.remove("board__cell--on");
+  });
 
   movesCounter();
   checkUserWins();
@@ -140,8 +137,9 @@ cells.forEach((cell) => {
 const startGame = () => {
   moves = 0;
   movesDisplay.innerText = `Moves: ${moves}`;
-  cellStates = assignCellBoolean(cells);
   gameActive = true;
+  cellStates = generateSolvableBoard(cells, boardSize, 5);
 };
 
 newGameBtn.addEventListener("click", startGame);
+startGame();
