@@ -45,14 +45,8 @@ const checkUserWins = () => {
   const win = cellStates.every((state) => state === false);
   if (win) {
     gameActive = false;
-    // const gameWonModal = new bootstrap.Modal(
-    //   document.querySelector("#gameWonModal"),
-    // );
-    // // gameWonModal.show();
-    // gameWonModal.addEventListener("shown.bs.modal", () => {
-    //   const totalMovesPara = document.querySelector("#winModalMovesPara");
-    //   totalMovesPara.innerText = `You won the game in ${moves}!`;
-    // });
+    totalMovesPara.innerText = `You won the game in ${moves} moves!`;
+    gameWonModal.show();
   }
   return win;
 };
