@@ -4,6 +4,11 @@ const cells = Array.from(nodeCells);
 const movesDisplay = document.querySelector("#movesDisplay");
 const newGameBtn = document.querySelector("#newGameBtn");
 
+// Modal element and bootstrap modal instances
+const winModalEl = document.querySelector("#gameWonModal");
+const gameWonModal = new bootstrap.Modal(winModalEl);
+const totalMovesPara = document.querySelector("#winModalMovesPara");
+
 /**
  * Initialises the game board by assigning each cell a random boolean state.
  * Value true represents an "on" cell and applies "board__cell--on" class to
@@ -40,10 +45,14 @@ const checkUserWins = () => {
   const win = cellStates.every((state) => state === false);
   if (win) {
     gameActive = false;
-    const gameWonModal = new bootstrap.Modal(
-      document.querySelector("#gameWonModal"),
-    );
-    gameWonModal.show();
+    // const gameWonModal = new bootstrap.Modal(
+    //   document.querySelector("#gameWonModal"),
+    // );
+    // // gameWonModal.show();
+    // gameWonModal.addEventListener("shown.bs.modal", () => {
+    //   const totalMovesPara = document.querySelector("#winModalMovesPara");
+    //   totalMovesPara.innerText = `You won the game in ${moves}!`;
+    // });
   }
   return win;
 };
