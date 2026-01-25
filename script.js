@@ -35,10 +35,6 @@ const assignCellBoolean = (cellsArr) => {
 let cellStates = assignCellBoolean(cells);
 let moves = 0;
 
-// Function to increase move counter when clicked
-// Initialise moves = 0
-// Call function inside handleToggleCell
-
 /**
  * Checks that all cells are off before alerting to the user that they have won.
  * @param {} e Click event passed through to event listener
@@ -48,13 +44,12 @@ const checkUserWins = () => {
   if (win) {
     alert("WINNER!!!!!!!!");
   }
+  return win;
 };
 
 // Increase moves
 const movesCounter = () => {
   ++moves;
-  console.log("moves", moves);
-
   movesDisplay.innerText = `Moves: ${moves}`;
 };
 
@@ -96,6 +91,7 @@ const handleToggleCell = (e) => {
 
   movesCounter();
   checkUserWins();
+
 };
 
 // Add event listener to cells only once
