@@ -102,3 +102,4 @@ Nice to have but NOT needed for MVP:
 ## Code Adaptations
 
 - Generating random booleans is adapted from [this post](https://www.30secondsofcode.org/js/s/random-boolean/) on **30secondsofcode**
+- Generating solvable boards code is adapted from [this](https://www.youtube.com/watch?v=ir6eVH5YzoU) YouTube video by **Let's Code Physics**
