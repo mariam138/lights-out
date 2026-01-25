@@ -23,15 +23,13 @@ const assignCellBoolean = (cellsArr) => {
     cellStatesArr[i] = Math.random() >= 0.5;
     if (cellStatesArr[i] === true) {
       cellsArr[i].classList.add("board__cell--on");
+    } else if (cellStatesArr[i] === false) {
+      cellsArr[i].classList.remove("board__cell--on");
     }
   }
 
   return cellStatesArr;
 };
-
-// Function to increase move counter when clicked
-// Initialise moves = 0
-// Call function inside handleToggleCell
 
 // Function which starts game
 const startGame = () => {
@@ -41,8 +39,6 @@ const startGame = () => {
   // Increase moves
   const movesCounter = () => {
     ++moves;
-    console.log("moves", moves);
-
     movesDisplay.innerText = `Moves: ${moves}`;
   };
   /**
