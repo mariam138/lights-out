@@ -5,7 +5,11 @@ const cells = Array.from(nodeCells);
 
 // Get moves display div
 const movesDisplay = document.querySelector("#movesDisplay");
-// console.log(movesDisplay);
+
+// Get new game btn
+const newGameBtn = document.querySelector('#newGameBtn');
+// console.log(newGameBtn);
+
 
 /**
  * Initialises the game board by assigning each cell a random boolean state.
@@ -97,3 +101,5 @@ const startGame = () => {
     cell.addEventListener("click", handleToggleCell);
   });
 };
+
+// startGame();
