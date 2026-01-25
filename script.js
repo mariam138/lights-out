@@ -84,7 +84,7 @@ const generateSolvableBoard = (cellsArr, boardSize, randomClicks = 5) => {
 /**
  * Checks that all cells are off before alerting to the user that they have won.
  * Prevents further interaction once user has won game.
- * @returns {boolean} If user has won game or not
+ * @returns {boolean} win - If user has won game or not
  */
 const checkUserWins = () => {
   const win = cellStates.every((state) => state === false);
@@ -131,7 +131,8 @@ cells.forEach((cell) => {
 });
 
 /**
- * Resets moves to 0, generates new board and sets gameActive flag to true when a new game is started.
+ * Resets all states when a new game is started, either when page is loaded or "new game"
+ * button is clicked.
  */
 const startGame = () => {
   moves = 0;
@@ -140,5 +141,7 @@ const startGame = () => {
   cellStates = generateSolvableBoard(cells, boardSize, 5);
 };
 
+// Allow new game to be started when the button is clicked
 newGameBtn.addEventListener("click", startGame);
+// Initialises a new game on page load
 startGame();
