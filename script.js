@@ -104,7 +104,8 @@ cells.forEach((cell) => {
 });
 // Function which starts game
 const startGame = () => {
-  movesCounter();
+  moves = 0;
+  movesDisplay.innerText = `Moves: ${moves}`;
 };
 
 newGameBtn.addEventListener("click", startGame);
