@@ -37,7 +37,7 @@ let moves = 0;
 
 /**
  * Checks that all cells are off before alerting to the user that they have won.
- * @param {} e Click event passed through to event listener
+ * @returns {boolean} If user has won game or not
  */
 const checkUserWins = () => {
   const win = cellStates.every((state) => state === false);
@@ -91,7 +91,6 @@ const handleToggleCell = (e) => {
 
   movesCounter();
   checkUserWins();
-
 };
 
 // Add event listener to cells only once
