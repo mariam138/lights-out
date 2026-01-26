@@ -90,7 +90,7 @@ body {
     width: 80%;
 
     @include large-screens {
-      width: 50%;
+      width: 46.5%;
     }
   }
 
@@ -115,7 +115,7 @@ body {
 
   // Prevents the user having to scroll on laptop screens while playing game
   @include large-screens {
-    max-width: 50%;
+    max-width: 46.5%;
   }
 
   // Default styling when light is off
