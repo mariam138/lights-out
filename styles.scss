@@ -126,8 +126,7 @@ body {
 
     // Styling for when light is on
     &--on {
-      background-color: #ffffab;
-      color: #1f1f1f;
+      background: url(assets/idea-bulb.png) no-repeat center/70% #ffffab;
     }
   }
 }
