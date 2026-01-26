@@ -1,6 +1,6 @@
 # Lights Out
 
-Interactive web game of Lights Out made using JavaScript, HTML, SCSS and Bootstrap.
+Interactive web game of Lights Out, based on the electronic game released by Tiger Electronics in 1995. Click [here](https://mariam138.github.io/lights-out/) to play!
 
 ## Pseudocode
 
