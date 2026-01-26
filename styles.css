@@ -12,7 +12,7 @@ body {
   }
 }
 .game__moves-display {
-  max-width: 30%;
+  width: 30%;
   border: #1f1f1f 1px solid;
   border-radius: 10px;
   background-color: #7fdcfe;
@@ -21,7 +21,7 @@ body {
 @media only screen and (min-width: 992px) {
   .game__moves-display {
     font-size: 1.75rem;
-    max-width: 15%;
+    width: 25%;
   }
 }
 .game__new-game-btn {
