@@ -106,5 +106,5 @@ body {
   cursor: pointer;
 }
 .board__cell--on {
-  background: url(assets/idea-bulb.png) no-repeat center/70% #ffffab;
+  background: url(assets/light.png) no-repeat center/50% #ffffab;
 }
