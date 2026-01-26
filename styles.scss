@@ -85,6 +85,18 @@ body {
       width: 50%;
     }
   }
+
+  &__modal {
+    background-color: #cbf0fd;
+
+    &-header {
+      border-bottom: #007fa8 1px solid;
+    }
+
+    &-footer {
+      border-top: none;
+    }
+  }
 }
 
 // Makes sure grid is always a square on all screen sizes

@@ -72,6 +72,15 @@ body {
     width: 50%;
   }
 }
+.game__modal {
+  background-color: #cbf0fd;
+}
+.game__modal-header {
+  border-bottom: #007fa8 1px solid;
+}
+.game__modal-footer {
+  border-top: none;
+}
 
 .board {
   max-width: 80%;
