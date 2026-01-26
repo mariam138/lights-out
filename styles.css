@@ -2,6 +2,10 @@ body {
   background-color: #cbf0fd;
 }
 
+.game__title {
+  font-size: 2.5rem;
+  font-weight: 600;
+}
 .game__moves-display {
   max-width: 30%;
   border: #1f1f1f 1px solid;
