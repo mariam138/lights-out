@@ -69,6 +69,14 @@ body {
       font-size: 1.5rem;
     }
   }
+
+  &__utils {
+    width: 80%;
+
+    @include large-screens {
+      width: 50%;
+    }
+  }
 }
 
 // Makes sure grid is always a square on all screen sizes
@@ -79,7 +87,7 @@ body {
 
   // Prevents the user having to scroll on laptop screens while playing game
   @include large-screens {
-    max-width: 45%;
+    max-width: 50%;
   }
 
   // Default styling when light is off

@@ -57,6 +57,14 @@ body {
     font-size: 1.5rem;
   }
 }
+.game__utils {
+  width: 80%;
+}
+@media only screen and (min-width: 992px) {
+  .game__utils {
+    width: 50%;
+  }
+}
 
 .board {
   max-width: 80%;
@@ -65,7 +73,7 @@ body {
 }
 @media only screen and (min-width: 992px) {
   .board {
-    max-width: 45%;
+    max-width: 50%;
   }
 }
 .board__cell {
