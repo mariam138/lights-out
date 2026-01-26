@@ -11,6 +11,14 @@ body {
     font-size: 3.25rem;
   }
 }
+.game__title-img {
+  width: 10%;
+}
+@media only screen and (min-width: 992px) {
+  .game__title-img {
+    width: 7%;
+  }
+}
 .game__moves-display {
   width: 25%;
   border: #1f1f1f 1px solid;

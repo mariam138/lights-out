@@ -18,6 +18,14 @@ body {
     @include large-screens {
       font-size: 3.25rem;
     }
+
+    &-img {
+      width: 10%;
+
+      @include large-screens {
+        width: 7%;
+      }
+    }
   }
   &__moves-display {
     width: 25%;
