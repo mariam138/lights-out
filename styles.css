@@ -15,7 +15,7 @@ body {
   width: 25%;
   border: #1f1f1f 1px solid;
   border-radius: 10px;
-  background-color: #7fdcfe;
+  background-color: #ffffab;
   box-shadow: 2px 2px 5px #1f1f1f;
 }
 @media only screen and (min-width: 992px) {
@@ -25,17 +25,19 @@ body {
   }
 }
 .game__new-game-btn {
-  background-color: #ffffab;
+  background-color: #007fa8;
+  color: whitesmoke;
   border-color: #1f1f1f;
 }
 .game__new-game-btn:hover {
-  background-color: #1f1f1f;
-  color: #ffffab;
-  border-color: #ffffab;
+  background-color: whitesmoke;
+  color: #007fa8;
+  border-color: #007fa8;
 }
 .game__new-game-btn:focus {
   background-color: whitesmoke;
   border-color: #1f1f1f;
+  color: #1f1f1f;
 }
 @media only screen and (min-width: 992px) {
   .game__new-game-btn {
@@ -43,14 +45,19 @@ body {
   }
 }
 .game__rules-btn {
+  background-color: whitesmoke;
+  color: #007fa8;
+  border-color: #007fa8;
+}
+.game__rules-btn:hover {
   background-color: #007fa8;
   color: whitesmoke;
   border-color: #1f1f1f;
 }
-.game__rules-btn:hover {
+.game__rules-btn:focus {
   background-color: whitesmoke;
-  color: #007fa8;
-  border-color: #007fa8;
+  border-color: #1f1f1f;
+  color: #1f1f1f;
 }
 @media only screen and (min-width: 992px) {
   .game__rules-btn {

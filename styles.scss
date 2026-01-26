@@ -23,7 +23,7 @@ body {
     width: 25%;
     border: #1f1f1f 1px solid;
     border-radius: 10px;
-    background-color: #7fdcfe;
+    background-color: #ffffab;
     box-shadow: 2px 2px 5px #1f1f1f;
 
     @include large-screens {
@@ -34,18 +34,20 @@ body {
 
   // Button for new game
   &__new-game-btn {
-    background-color: #ffffab;
+    background-color: #007fa8;
+    color: whitesmoke;
     border-color: #1f1f1f;
 
     &:hover {
-      background-color: #1f1f1f;
-      color: #ffffab;
-      border-color: #ffffab;
+      background-color: whitesmoke;
+      color: #007fa8;
+      border-color: #007fa8;
     }
 
     &:focus {
       background-color: whitesmoke;
       border-color: #1f1f1f;
+      color: #1f1f1f;
     }
 
     @include large-screens {
@@ -55,14 +57,20 @@ body {
 
   // Button which displays the rules modal
   &__rules-btn {
-    background-color: #007fa8;
-    color: whitesmoke;
-    border-color: #1f1f1f;
+    background-color: whitesmoke;
+    color: #007fa8;
+    border-color: #007fa8;
 
     &:hover {
+      background-color: #007fa8;
+      color: whitesmoke;
+      border-color: #1f1f1f;
+    }
+
+    &:focus {
       background-color: whitesmoke;
-      color: #007fa8;
-      border-color: #007fa8;
+      border-color: #1f1f1f;
+      color: #1f1f1f;
     }
 
     @include large-screens {
