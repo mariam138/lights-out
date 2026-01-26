@@ -20,7 +20,7 @@ body {
     }
   }
   &__moves-display {
-    width: 30%;
+    width: 25%;
     border: #1f1f1f 1px solid;
     border-radius: 10px;
     background-color: #7fdcfe;
@@ -28,7 +28,7 @@ body {
 
     @include large-screens {
       font-size: 1.75rem;
-      width: 25%;
+      width: 35%;
     }
   }
 
