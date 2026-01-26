@@ -55,10 +55,10 @@ const toggleCellState = (index, size, statesArr) => {
  * "new game". Each board generated is solvable.
  * @param {HTMLElement[]} cellsArr - array of cells from game board
  * @param {number} boardSize - size of game board
- * @param {number} randomClicks - number of random clicks to generate, defaults to 5
+ * @param {number} randomClicks - number of random clicks to generate, defaults to 15
  * @returns {boolean[]} - array containing the corresponding states of each cell
  */
-const generateSolvableBoard = (cellsArr, boardSize, randomClicks = 5) => {
+const generateSolvableBoard = (cellsArr, boardSize, randomClicks = 20) => {
   // Starts game with all lights off
   const statesArr = Array(cellsArr.length).fill(false);
 
